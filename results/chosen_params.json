@@ -1,0 +1,31 @@
+{
+  "LR": {
+    "C": 3.0
+  },
+  "CART": {
+    "depth": 12
+  },
+  "KNN": {
+    "k": 3
+  },
+  "RF": {
+    "trees": 130,
+    "features": 0.22
+  },
+  "HGB": {
+    "rounds": 55,
+    "leaves": 25
+  },
+  "DNN": {
+    "width": 96,
+    "lr": 0.003
+  },
+  "CNN": {
+    "width": 20,
+    "lr": 0.002
+  },
+  "GRU": {
+    "width": 80,
+    "lr": 0.002
+  }
+}
